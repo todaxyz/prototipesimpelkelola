@@ -1,0 +1,10 @@
+{
+  "description": "A store management app for organizing products, store details, and employees in one place, helping business owners manage daily operations with ease.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
